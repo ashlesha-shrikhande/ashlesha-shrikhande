@@ -4,4 +4,4 @@ I build Full-Stack Agentic AI apps, with a particular interest in Agentic OCR. I
 
 Lately, I've been exploring how far AI agents can go, from generating responses to actually getting things done.
 
-![Ashlesha's Contributions](https://rshah.org)
+![Ashlesha's Contributions](https://ghchart.rshah.org/8a4840/ashlesha-shrikhande)
